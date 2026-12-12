@@ -6,6 +6,8 @@
 // @match        https://www.youtube.com/*
 // @run-at       document-idle
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/PenguinSoupX/youtube-likes-migrator/master/youtube-likes-migrator.user.js
+// @downloadURL  https://raw.githubusercontent.com/PenguinSoupX/youtube-likes-migrator/master/youtube-likes-migrator.user.js
 // ==/UserScript==
 
 (() => {
